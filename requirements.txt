@@ -1,0 +1,3 @@
+# Timeline Skill - Python dependencies
+# Core: uses only Python stdlib (sqlite3, json, argparse)
+# No external dependencies required for V1
